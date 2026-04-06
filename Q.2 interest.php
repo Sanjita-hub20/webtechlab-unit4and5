@@ -17,9 +17,7 @@ $ci=$p*pow((1+$r/100),$t);
 echo "<h3 style='text-align:center;color:blue'>Compound Interest = ".$ci."</h3>";
 }
 ?>
-</div>
-</body>
-</html>
+<!DOCTYPE html>
 <html>
 <head>
 <style>
