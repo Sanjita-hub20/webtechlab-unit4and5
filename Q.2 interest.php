@@ -83,3 +83,6 @@ background:#27ae60;
 <button name="compound">Compound Interest</button>
 </center>
 </form>
+</div>
+</body>
+</html>
